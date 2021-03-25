@@ -1,5 +1,5 @@
 <ul>
-  <li><h4>1.17 Customization</h4>
+  <li><h3>1.17 Customization</h3>
     <ul>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.17%5D-Chunk-Provider-Settings">Chunk Provider Settings</a></li>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.17%5D-Biome-Provider-Settings">Biome Provider Settings</a></li>
