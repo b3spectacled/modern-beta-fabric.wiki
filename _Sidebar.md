@@ -1,8 +1,8 @@
 <ul>
   <li><h3>Using Modern Beta</h3>
     <ul>
-      <li>Client</li>
-      <li>Server</li>
+      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/%5BUsing-Modern-Beta%5D-Client-(SP)">Client (SP)</a></li>
+      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/%5BUsing-Modern-Beta%5D-Server-(MP)">Server (MP)</a></li>
     </ul>
   </li>
   <li><h3>1.17 Customization</h3>
