@@ -2,4 +2,4 @@ Select the _Modern Beta_ world type.
 
 Click through the customization menu to select different world types: `Beta 1.7.3`, `Alpha 1.1.2_01`, `Infdev 20100415`, `Infdev 20100227`, `Indev 20100223`.  You can customize various generation and biome settings here. See [Generator Settings](https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.17%5D-Generator-Settings) and [Biome Settings](https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.17%5D-Biome-Settings) for more info.
 
-You can configure rendering settings for Modern Beta through Mod Menu (recommended) or in the config/modernbeta.json file.
+You can configure rendering settings for Modern Beta through Mod Menu (recommended) or in the config/modern_beta/rendering_config.json file.
