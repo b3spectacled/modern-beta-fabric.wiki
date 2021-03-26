@@ -1,4 +1,10 @@
 <ul>
+  <li><h3>Using Modern Beta</h3>
+    <ul>
+      <li>Client</li>
+      <li>Server</li>
+    </ul>
+  </li>
   <li><h3>1.17 Customization</h3>
     <ul>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.17%5D-Generator-Settings">Generator Settings</a></li>
