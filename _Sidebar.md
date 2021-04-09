@@ -33,7 +33,7 @@
   <li><h3>Misc</h3>
    <ul>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/Updating-Old-Worlds">Updating Old Worlds</a></li>
-      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/%5BUsing-Modern-Beta%5D-Server-(MP)">Changelog</a></li>
+      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/Changelog">Changelog</a></li>
    </ul>
   </li>
 </ul>
