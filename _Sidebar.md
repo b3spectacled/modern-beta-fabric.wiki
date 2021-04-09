@@ -13,6 +13,7 @@
       <li><h4>Customization through Datapacks</h4></li>
       <ul>
         <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.16%5D-Data-Pack-Biome-Settings">Biome Settings</a></li>
+        <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.16%5D-Data-Pack-Links">Data Pack Links</a></li>
       </ul>
     </ul>
   </li>
