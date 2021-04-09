@@ -1,3 +1,36 @@
+### v1.0.8
+* Fixed Beta Taigas not snowing properly.
+* Added Tech Reborn compatibility to non-vanilla Biome types.
+
+### v1.0.7
+* Added old clay generator, clay veins generate more rarely.
+* Added option to render game version in top-left corner.
+* Updated various text strings.
+* Fixed terrain pattern generation.
+
+### v1.0.6
+* Fog colors changed to be more accurate for Beta biome type (more of the sky color is sampled).
+* Mushroom Fields now properly generate when using Vanilla/Modded biome type, uncommonly generating in the middle of jungles.
+
+### v1.0.5
+* Added "useFixedSeed" rendering config option, enable to use fixed seed for Beta biome coloration (no longer have to set fixed seed option to seed other than 0 to use).
+* Reversed Indev house doorway to face spawn position.
+* Fixed ocean shrines not generating when using the Vanilla/Modded biome type.
+
+### v1.0.4
+* Updated vanilla biome colors for Beta biomes.
+* Small optimizations for Beta climate sampling.
+* Updated data pack.
+
+### v1.0.3
+* Improved modded ore compatibility for custom biome types, though not completely guaranteed (Vanilla/Modded biome type should always be compatible). Astromine's ores now work, while other mods, like Tech Reborn, may not due to how each mod injects ores. Please create an issue on the mod's Github page if you encounter a possible incompatibility.
+* Fixed issue where Modern Beta's biomes would not work with the Buffet biome option. Using these world types with the mod's biomes is not recommended as many of the generator features depend on their respective world type.
+* "Fixed" server bug caused by MC-195468. Server owners should no longer have to restart their server after creating a world with this mod.
+* Re-implemented (mostly) original player spawning behavior. Players will now spawn on beaches (or deserts) for the Beta, Alpha, and Infdev 20100415 world types, like in the old days.
+* Indev Hell theme now generates podzol for the topsoil block.
+* Updated Ocean Shrine structure salt, to avoid generation collisions with modded structures.
+* Various internal changes for the above fixes, updated data pack.
+
 ### v1.0.2
 * Fixed default biome type not being correctly set for SP worlds.
 * Added generateOceans option for all infinite world types, only applies to Beta and Vanilla biome types.
@@ -112,5 +145,5 @@
 * Added temporary fix for floating structures.
 * Fixes for configuration files, in particular one where the folder and file would not generate in server folders.
 
-###v0.1
+### v0.1
 * Initial release.
