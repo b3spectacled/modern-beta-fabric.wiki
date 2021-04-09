@@ -74,3 +74,43 @@
 * All settings can be set in config/modernbeta.json file for servers.
 * Updated data pack.
 
+### v0.4
+* Added client-side Alpha sunset render option.
+* Removed custom config and replaced with AutoConfig/Mod Menu integration for rendering-related settings.
+* Overhauled generation-related settings, which are now stored in level save data. Added world type customization screens to go with this. Server world gen settings should still be changed by the config/modernbeta.json file but changes will only apply to initial world creation as the settings will then be stored in the save file.
+
+### v0.3.3
+* Fixed crash on MacOS, thanks comp500!
+
+### v0.3.2
+* Replaced freeze top layer feature with Beta port. Initial snow and ice generation should be Beta accurate now. You may see patches of snow outside of cold biomes again!
+* Fixed sand beach generation bug.
+* Removed biome tint from sugar cane, now render in their original light-green color.
+* Changed water colors for all biomes to original-ish indigo color.
+* Updated data pack files are included with this release.
+
+### v0.3.1
+* Fixed issue where ravines generated incorrectly.
+* Cave generation seed is now set correctly when using Alpha or Skylands worldtype.
+
+### v0.3
+* Re-implemented Beta cave gen, tested on 404, panorama (2151901553968352745) seeds.
+* Re-implemented Beta temperature/humidity color shift for tall grass. Comparison: https://i.imgur.com/2x3lopN.png
+* Added 'Alpha Plus' configuration option, enable to generate both regular and winter Alpha biomes in the same world.
+* Added fixed seed configuration option for use on servers with Modern Beta. Set to server seed to generate the correct temperature/humidity noisemaps for grass/foliage colormaps and sky colors.
+* Releases will now include a data pack containing the biome and feature worldgen files used in Modern Beta, as a separate download. Customize biomes and add the data pack during world creation to apply changes.
+
+### v0.2.1
+* Re-implemented client-side temperature/humidity noise-based Beta grass colors. Texture packs like this one are possible again!
+* Fixed issue with config file not being created.
+
+### v0.2
+* Added Skylands world type, a re-implementation of Beta sky dimension terrain generator. Uses Beta biome provider.
+* Added Alpha world type, a re-implementation of Alpha 1.1.2_01 terrain generator. Uses a new Alpha biome provider and Alpha-based tree decorator.
+* Added new config option, 'alpha-winter-mode'. Set to true to generate winter worlds!
+* Regular oceans now generate by default in Beta world type. The 'generate-oceans' option should still be set to get lukewarm, warm, cold, and frozen oceans.
+* Added temporary fix for floating structures.
+* Fixes for configuration files, in particular one where the folder and file would not generate in server folders.
+
+###v0.1
+* Initial release.
