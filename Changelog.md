@@ -1,3 +1,27 @@
+### v1.1.0
+* Major GUI and Biome provider changes/improvements/fixes:
+   * Reworked World Customization GUI, all Modern Beta world types stuffed into single MC World Type, titled "Modern Beta".
+   * Players are no longer restricted to Sky, Classic, Winter, and Plus biome presets. These presets have been removed and replaced with a Single biome option; for any world type, you can now pick any biome though the Buffet biome customization interface.
+   * Players can now customize which biomes generate for the Beta biome type. You can pick any biome through the Buffet biome customization interface to generate in place of a particular Beta biome.
+   * Players can now customize land and ocean biome sizes for the Vanilla biome type.
+   * Players can now pick any biome type for Indev worlds. Indev themes still apply for various time/weather effects. Snowy Indev theme has been removed.
+   * Configuration has now been split into multiple files under config/modern_beta.
+* Added a new custom world type: Beta Islands
+   * Based on The End terrain generation, accurate Beta terrain gen but generating as large island chains separated by expansive oceans!
+   * Players start on a medium-sized island(s) centered on 0/0. Go out far enough and you'll discover large island chains.
+   * Players can adjust various settings governing the generation of the center and outer islands, see below:
+* Added several settings for the Beta Islands world type:
+   * centerOceanLerpDistance: Length of transition from center ocean to outer islands in chunks.
+   * centerOceanRadius: Center ocean radius in chunks.
+   * centerIslandFalloff: Controls how quickly the center island transitions into ocean, effectively controlling center island size.
+   * outerIslandNoiseScale: Controls outer island/ocean size. Higher values means more Beta terrain will be exposed and larger oceans.
+   * outerIslandNoiseOffset: Controls the proportion of the outer islands/ocean. Higher values means more Beta terrain will be exposed.
+* Improved surface generation for certain vanilla biomes, notably Mountain and Badlands biomes.
+* Adjusted tall grass density to more accurately reflect Beta 1.7.3 generation.
+* Adjusted mob spawns for most biomes, removed fish from non-ocean biomes.
+* Reworked how features generate on Indev worlds; Indev Edge biomes no longer generate.
+* Find the updated data pack for this release below.
+
 ### v1.0.8
 * Fixed Beta Taigas not snowing properly.
 * Added Tech Reborn compatibility to non-vanilla Biome types.
