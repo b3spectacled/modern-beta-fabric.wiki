@@ -1,0 +1,23 @@
+Can you add a Beta 1.8+ terrain generator?
+
+* Sorry, I am not interested in adding post-b1.7 terrain generators.
+
+Can you write a Fabric equivalent of the Beta Days gameplay mod?
+
+* I certainly would like to see such a mod, but I do not have time to write it myself.
+
+The [insert notable seed here] seed does not work!
+
+* Please note that with seeds for versions Alpha 1.2 (used to create the 'pack.png' screenshot) and newer, you will want to use the Beta world type.  For other Alpha seeds, like the 'Skull on Fire' or Herobrine seeds, you will want to use the Alpha world type.
+
+Why do some things like ores or trees do not generate in the same places they did in their original version?
+
+* While this mod features backports of some old features like larger big trees, noise-based tree decoration, and the old clay generator, the focus is more on bringing modern features to classic terrain, so the mod uses vanilla feature (tree, ore, plants, etc.) populators whenever possible.  While possible to have everything generate exactly as they used to, it is a great deal of work to port and maintain every single generation feature for every world type in the mod.
+
+Do you plan to support Minecraft 1.17?
+
+* Yes (the caves part of it, at least)!  Check out the snapshot releases if you're interested in seeing where mod development is for the moment.
+
+Can you add Forge support?
+
+* No, sorry.  Fabric offers much more for mod development and its flexibility allows me to update even for snapshots.  Please see the excellent Beta+ if you would like to see modernized Beta terrain on Forge.
