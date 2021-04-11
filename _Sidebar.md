@@ -7,13 +7,13 @@
  </li>
  <li><h3>1.16 Customization</h3>
     <ul>
-      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.16%5D-Generator-Settings">Generator Settings</a></li>
-      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.16%5D-Biome-Settings">Biome Settings</a></li>
-      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.16%5D-Rendering-Settings">Rendering Settings</a></li>
+      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/Generator-Settings">Generator Settings</a></li>
+      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/Biome-Settings">Biome Settings</a></li>
+      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/Rendering-Settings">Rendering Settings</a></li>
       <li><h4>Customization through Datapacks</h4></li>
       <ul>
-        <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.16%5D-Data-Pack-Biome-Settings">Biome Settings</a></li>
-        <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.16%5D-Data-Pack-Links">Data Pack Links</a></li>
+        <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/Data-Pack-Biome-Settings">Biome Settings</a></li>
+        <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/Data-Pack-Links">Data Pack Links</a></li>
       </ul>
     </ul>
   </li>
