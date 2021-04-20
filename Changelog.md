@@ -1,3 +1,11 @@
+### v1.1.1
+* Improved structure generation for Infdev 20100227 and Indev worlds.
+* Improved surface generation for Infdev 2010227 worlds when using vanilla biomes.
+* Moved Infdev 2010227 flower generation out of raw generation and adapted as a feature specific to Infdev 227 biomes.
+* Adjusted classic water color.
+* Fixed various issues with Infdev 20100227 and Indev terrain generators.
+* Updated data pack.
+
 ### v1.1.0
 * Major GUI and Biome provider changes/improvements/fixes:
    * Reworked World Customization GUI, all Modern Beta world types stuffed into single MC World Type, titled "Modern Beta".
