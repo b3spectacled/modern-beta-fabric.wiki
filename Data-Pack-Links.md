@@ -3,6 +3,8 @@ Modern Beta can utilize the new data pack-based custom world gen features introd
 See the [wiki link](https://minecraft.fandom.com/wiki/Custom_world_generation) for more information on the format.  See [this link](https://github.com/slicedlime/examples) for the latest version of the vanilla MC worldgen files.
 
 ***
+### v1.1.1
+https://github.com/b3spectacled/modern-beta-fabric/releases/download/v1.1.1/Modern.Beta.Fabric.v1.1.1.zip
 
 ### v1.1.0
 https://github.com/b3spectacled/modern-beta-fabric/releases/download/v1.1.0/Modern.Beta.Fabric.v1.1.0.zip
