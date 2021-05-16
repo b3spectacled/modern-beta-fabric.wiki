@@ -3,6 +3,7 @@
    <ul>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/%5BUsing-Modern-Beta%5D-Client-(SP)">Client (SP)</a></li>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/%5BUsing-Modern-Beta%5D-Server-(MP)">Server (MP)</a></li>
+      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/Known-Issues-and-Incompatibilies">Known Issues/Incompatibilies</a></li>
    </ul>
  </li>
  <li><h3>1.16 Customization</h3>
