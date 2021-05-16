@@ -4,7 +4,7 @@ It is possible to update original Alpha/Beta worlds to 1.16+ and generate new co
 
 1. Backup the original world.
 
-2. Before the level conversion, store your current inventory in a chest if you wish to retain it.
+2. Before the level conversion, store your current inventory in a chest if you wish to retain it, since the level.dat file must be replaced.
 
 3. Update the original world to the current vanilla version of Minecraft.  There are guides for this for a given world format and will not be covered here.
 
