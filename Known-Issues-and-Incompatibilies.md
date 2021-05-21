@@ -8,3 +8,4 @@
 * **Hydrogen:** Causes a world generation crash when _Modern Beta_ attempts to replace biome data with ocean biomes. 
   * _Workaround:_ Turning off the _Generate Oceans_ option should allow the world to generate.
 * **Tic-tacs**
+* **Mobs Main Menu**
