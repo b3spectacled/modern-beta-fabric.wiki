@@ -14,7 +14,7 @@ Why do some things like ores or trees do not generate in the same places they di
 
 * While this mod features backports of some old features like larger fancy oak trees, noise-based tree decoration, and the old clay generator, the focus is more on bringing modern features to classic terrain, so the mod uses vanilla feature (tree, ore, plants, etc.) populators whenever possible.  While possible to have everything generate exactly as they used to, it is a great deal of work to port and maintain every single generation feature for every world type in the mod.
 
-Do you plan to support Minecraft 1.17?
+Do you plan to support Minecraft 1.17/1.18?
 
 * Yes (the caves part of it, at least)!  Check out the snapshot releases if you're interested in seeing where mod development is for the moment.
 
