@@ -1,5 +1,5 @@
 * Thanks to [SuperCoder7979](https://github.com/SuperCoder7979/), whose work helped me understand Fabric, particularly in the area of worldgen, and for allowing me to use their GoVote and mixin code.
 * Thanks to [MrBurger](https://github.com/mrburger), [Ted80](https://github.com/Ted80-Minecraft-Mods/), [Minecrell](https://github.com/minecrell/), and [SkyDeckAGoGo](https://github.com/SkyDeckAGoGo/), whose lovely mods and data packs inspired me to create Modern Beta.
-* Thanks to [Arenovas](https://github.com/Arenovas/), for Indev 20100223 mappings, and ClassiCube, for [documenting](https://github.com/UnknownShadow200/ClassiCube/wiki/Minecraft-Classic-map-generation-algorithm) the Minecraft Classic generation algorithm and providing additional implementation details.
+* Thanks to [Arenovas](https://github.com/Arenovas/), for Indev 20100223 mappings, and ClassiCube, for [documenting](https://github.com/UnknownShadow200/ClassiCube/wiki/Minecraft-Classic-map-generation-algorithm) the Minecraft Classic generation algorithm for additional implementation details.
 * Thanks to [Amb0s](https://github.com/Amb0s/) and [PaulEvs](https://github.com/paulevsGitch/) for their assistance in porting the Infdev 20100415 terrain generator and allowing me to reference their ports.
 * Thanks to [comp500](https://github.com/comp500/) for contributing a crash fix.
