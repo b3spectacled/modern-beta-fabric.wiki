@@ -14,7 +14,7 @@ Why do some things like ores or trees do not generate in the same places they di
 
 * While this mod features backports of some old features like larger fancy oak trees, noise-based tree decoration, and the old clay generator, the focus is more on bringing modern features to classic terrain, so the mod uses vanilla feature (tree, ore, plants, etc.) populators whenever possible.  While possible to have everything generate exactly as they used to, it is a great deal of work to port and maintain every single generation feature for every world type in the mod.  
 
-* You may also notice anachronistic features like tall grass (and trees in the case of Infdev 02272010) in older world types; this is to make older world types survival-friendly as the mod makes no attempt to alter gameplay.
+* You may also notice anachronistic features like tall grass (and trees in the case of Infdev 02272010) in older world types; this is to make older world types survival-friendly as the mod makes no attempt to alter gameplay.  Feel free to use the provided data pack files to modify the biomes to your liking.
 
 Do you plan to support Minecraft 1.17/1.18?
 
