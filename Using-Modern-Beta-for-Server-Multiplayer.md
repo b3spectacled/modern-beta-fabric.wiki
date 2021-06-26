@@ -1,4 +1,4 @@
-In server.properties, set level-type to `beta`, `skylands`, `alpha`, `infdev (1.16)` / `infdev_415 (1.17)`, `infdev_old (1.16)` / `infdev_227 (1.17)`, `indev`, or `beta_islands` and level-seed to your desired seed.
+In server.properties, set level-type to `beta`, `skylands`, `alpha`, `infdev_611`, `infdev_415`, `infdev_227`, `indev`, or `beta_islands` and level-seed to your desired seed.
 
 Set generation and biome options in `config/modern_beta/generator_config.json` and `config/modern_beta/biome_config.json`, respectively.  See [Generator Settings](https://github.com/b3spectacled/modern-beta-fabric/wiki/Generator-Settings) and [Biome Settings](https://github.com/b3spectacled/modern-beta-fabric/wiki/Biome-Settings) for more info.
 
