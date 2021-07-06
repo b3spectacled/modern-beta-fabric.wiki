@@ -1,5 +1,7 @@
 Configuration settings can be found in `config/modern_beta/biome_config.json`.
 
+Biome settings are stored per-world in the level.dat file. Settings that are not present in the level.dat file (e.g. settings that are added in a newer version of the mod) will default to the value in the configuration file.
+
 Please note that while Modern Beta adds many classic biomes, none generate with the vanilla overworld biome source; biome generation in vanilla worlds should not be affected whatsoever.
 
 ## Table of Contents
