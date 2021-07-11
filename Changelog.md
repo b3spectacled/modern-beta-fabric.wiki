@@ -1,3 +1,35 @@
+### v2.2.0
+* All world/biome generation settings relevant to a world/biome type are now saved to the level file, instead of just the ones that are modified from the defaults.
+* Server world creation updated to be consistent with client world creation. Instead of specifying the Modern Beta world type in the server.properties 'level-type' field, users should now set 'level-type' to 'modern_beta' and set the Modern Beta world type through the 'worldType' field in the Modern Beta generation config file.
+* Added an explicit in-game warning if the user has Hydrogen installed. Currently, there is a conflict between Modern Beta and Hydrogen if the 'generateOceans' option is enabled, so the option is disabled in this case.
+* Fixed Beta biome colors not working if generating a Beta world for a non-Overworld dimension.
+* Fixed ocean feature generation for Indev worlds.
+* Fixed server world creation issue.
+
+### v2.1.1
+* Ocean Shrines no longer blow up Superflat worlds on second load.
+
+### v2.1.0
+* [1.17] Added amethyst geodes to Alpha, Infdev, and Indev biomes.
+* Added option 'generateOceanShrines' to toggle generation of Ocean Shrines when relevant.
+* [1.17] Moved goat spawns from Beta Taiga to Beta Tundra.
+* Removed sandstone generation from Alpha and Infdev world types.
+* Spruced up world creation GUI, added some text colors, tooltips to some options for clarity.
+* Updated mod metadata, with additional credits.
+* Some small optimizations.
+
+### v2.0.0
+* Major version change, worlds made under previous versions are incompatible.
+* Added Infdev 20100611 terrain generator, with the Alpha 1.1.2_01 biome as the default single biome.
+* Added rendering option for old fog colors, which was previously hardcoded for just the Beta biome type.
+* Added generation options for Beta Islands world type to allow better control of the size of the center island.
+  * centerIslandRadius: Control the radius, in chunks, of the center spawn island.
+  * centerIslandFalloff: Control the transition of the center island into ocean.  Higher values -> more abrupt transition.
+  * generateOuterIslands: Toggle generation of outer islands.
+* Removed bamboo generation from the Beta Rainforest biome.
+* Fixed biome colors for some old biomes.
+* Updated data pack.
+
 ### v1.1.1
 * Improved structure generation for Infdev 20100227 and Indev worlds.
 * Improved surface generation for Infdev 2010227 worlds when using vanilla biomes.
