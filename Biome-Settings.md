@@ -69,3 +69,7 @@ Size of normal/land biomes.
 **Default:** `6`
 
 Size of ocean biomes, if `generateOceans` option is enabled.
+
+***
+
+_Updated as of v2.2.0 (1.16.5/1.17.1)_
