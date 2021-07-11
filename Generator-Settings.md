@@ -4,16 +4,16 @@ Generation settings are stored per-world in the level.dat file. Settings that ar
 
 ## Table of Contents
 
-* [All Terrain Generator Options](https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.16%5D-Generator-Settings#all-terrain-generator-options)
-* [Infinite Terrain Generator Options](https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.16%5D-Generator-Settings#infinite-terrain-generator-options)
-* [Indev Terrain Generator Options](https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.16%5D-Generator-Settings#indev-terrain-generator-options)
-* [Beta Islands Terrain Generator Options](https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.16%5D-Generator-Settings#beta-islands-terrain-generator-options)
+* [All Terrain Generator Options](https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.17%5D-Generator-Settings#all-terrain-generator-options)
+* [Infinite Terrain Generator Options](https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.17%5D-Generator-Settings#infinite-terrain-generator-options)
+* [Indev Terrain Generator Options](https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.17%5D-Generator-Settings#indev-terrain-generator-options)
+* [Beta Islands Terrain Generator Options](https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.17%5D-Generator-Settings#beta-islands-terrain-generator-options)
 
 ## All Terrain Generator Options
 
 ### worldType
 
-**Options:** `beta`, `skylands`, `alpha`, `infdev`, `infdev_old`, `indev`, `beta_islands`
+**Options:** `beta`, `skylands`, `infdev_611`, `infdev_415`, `infdev_227`, `indev`, `beta_islands`
 
 Specifies which terrain generator is used to generate the world.
 
@@ -23,11 +23,17 @@ Specifies which terrain generator is used to generate the world.
 
 **Options:** `true`, `false`
 
-**Available to:** `beta`, `alpha`, `infdev`, `infdev_old`, `beta_islands`
+**Available to:** `beta`, `alpha`, `infdev_611`, `infdev_415`, `infdev_227`, `indev`, `beta_islands`
 
 Specify whether ocean biomes are assigned to bodies of water, for the purpose of generating ocean features, mobs, and structures.  
 
 This does not affect the terrain generation in any way.
+
+### generateOceanShrines
+
+**Options:** `true`, `false`
+
+Specify whether the Ocean Shrine structure generates.
 
 ## Indev Terrain Generator Options
 
@@ -69,11 +75,17 @@ Specify Indev cave radius multiplier.
 
 ## Beta Islands Terrain Generator Options
 
-### centerOceanLerpDistance
+### centerOceanRadius
 
 **Default:** `16` chunks
 
-Length of transition from center ocean to outer islands in chunks.
+Center island radius in chunks.
+
+### centerIslandFalloff
+
+**Default:** `4.0`
+
+Controls how quickly the center island transitions into ocean. Higher values mean more abrupt transitions.
 
 ### centerOceanRadius
 
@@ -81,11 +93,11 @@ Length of transition from center ocean to outer islands in chunks.
 
 Center ocean radius in chunks.
 
-### centerIslandFalloff
+### centerOceanLerpDistance
 
-**Default:** `4.0`
+**Default:** `16` chunks
 
-Controls how quickly the center island transitions into ocean, effectively controlling center island size.
+Length of transition from center ocean to outer islands in chunks.
 
 ### outerIslandNoiseScale
 
@@ -99,3 +111,6 @@ Controls outer island/ocean size. Higher values means more Beta terrain will be 
 
 Controls the proportion of the outer islands/ocean. Higher values means more Beta terrain will be exposed.
 
+***
+
+_Updated as of v2.2.0 (1.16.5/1.17.1)_
