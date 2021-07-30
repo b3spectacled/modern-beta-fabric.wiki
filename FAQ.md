@@ -26,4 +26,4 @@ Can you add Forge support?
 
 Do the Far Lands generate for the Beta and Alpha world types?
 
-* Yes.
+* Yes. Try the command `/tp 12550800 ~ ~`.
