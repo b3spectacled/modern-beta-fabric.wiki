@@ -25,7 +25,7 @@
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.17%5D-Rendering-Settings">Rendering Settings</a></li>
       <li><h4>Customization through Datapacks</h4></li>
       <ul>
-        <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.17%5D-Data-Pack-Noise-Settings">Noise Settings</a></li>
+        <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/%5B1.17%5D-Data-Pack-Links">Data Pack Links</a></li>
       </ul>
     </ul>
   </li>
