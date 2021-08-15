@@ -22,7 +22,7 @@ Do you plan to support Minecraft 1.17/1.18?
 
 Can you add Forge support?
 
-* No, don't ask.  Fabric offers much more for mod development and its flexibility allows me to update even for snapshots.
+* No, don't ask.  Fabric offers much more for mod development and its flexibility allows me to update even for snapshots.  Please take a look at [Beta+](https://www.curseforge.com/minecraft/mc-mods/beta-plus) (updated up to 1.14) for a Forge-based Beta terrain generation mod.
 
 Do the Far Lands generate for the Beta and Alpha world types?
 
