@@ -10,4 +10,4 @@ If you have Modern Beta client-side and are connecting to a server with Modern B
 
 ***
 
-_Updated as of v2.2.0 (1.16.5/1.17.1)_
+_Updated as of v2.7 (1.17.1)_
