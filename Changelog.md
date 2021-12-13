@@ -1,3 +1,79 @@
+### 2.8.1
+* Fix crash when customizing Classic or Indev worlds.
+
+### 2.8
+* Updated world creation GUI.
+    * World type specific settings are now in a separate settings menu, like biome settings.
+    * To address reduced information density, a preview of the settings is shown as a tooltip when hovering over the Settings option.
+    * Beta/PE biome settings are once again shown in a simple list.
+* The 'generateOceans' setting has been moved from being stored in world settings to biome settings. Previous worlds should remain compatible (back-ups are still recommended).
+* The 'renderLowClouds' option has been replaced with a full slider to adjust cloud height.
+* Improved player spawning behavior. Players are now spawned at the correct world height. Check out 'gargamel' for an example of this!
+* Fixed an issue with stone basin generation for some Infdev world types.
+* Find the updated data pack below.
+
+### 2.7.1
+* Removed debug code that was left in the previous release.
+* Fixed sea level issue with Classic 0.30 terrain generator.
+
+### 2.7
+* Added Infdev 20100420 world type, which generates terrain that is distinct from both the Infdev 20100415 and Infdev 20100611 world types.
+* Added Classic 0.30 world type, based on the Minecraft c0.30-3 client.  Indev Normal is the default biome for this world type.
+* Added Infdev 420 biomes, normal and winter-themed. The normal biome is the default for the Infdev 20100420 world type.
+* Added Infdev 611 biomes, normal and winter-themed. The normal biome replaces the Alpha biome as the default biome for the Infdev 20100611 world type.
+* Expanded climate sampling for Beta, Beta Islands, and Pocket Edition world types. These world types can now sample the built-in temperature and downfall values, otherwise just used for biome tinting, of biomes for world generation when using the Single and Vanilla biome types.
+    * Added a new 'sampleClimate' option in the GUI for single player worlds and generation config for servers.
+    * When disabled, the world will generate original, unaffected terrain with biomes simply overlaid like in other world types.
+* Vanilla deep ocean biomes are now also injected in bodies of water at least 16 blocks deep when using the vanilla biome type. This fixes monuments not generating when using this biome type since deep oceans would not generate before.
+* Renamed 'count_infdev_noise' decorator to 'count_infdev_415_noise', to distinguish itself from the new decorators added for the Infdev 420 and 611 biomes for tree generation.
+* Removed more anachronistic surface decorations from Infdev 415 biomes (i.e. flowers, cacti, etc.).
+* Fixed ore compatibility with the TechReborn 1.17 beta.
+* Find the updated data pack below.
+
+### 2.6
+* Compressed mod icon.
+* Updated mod filename.
+
+### v2.5.1
+* Fix potential spawn finding crash when generating small (128x128) Indev worlds.
+
+### v2.5.0
+* Added monument generation, for Beta, PE, and vanilla biome types.
+  * Added config option for server generation.
+  * Added a generation toggle in the world creation screen.  Since they are ill-suited for the shallow waters of Beta and Alpha worlds, the option is set to Off by default for all world types except for Infdev 611 and Beta Islands.  You can toggle the option to generate them for Beta and other world types, but be prepared to travel for thousands of blocks.
+  * Please note that the /locate command currently does not work for ocean structures like monuments and Ocean Shrines.
+* Find the updated data pack below.
+
+### v2.4.1
+* Fixed Savanna biomes having incorrect mob spawns.
+* Find the updated biome/feature datapack below.
+
+### v2.4.0
+* Cloth Config is no longer an included dependency to reduce mod size.  If you do not have it, then download it [here](https://www.curseforge.com/minecraft/mc-mods/cloth-config/).
+* Added option to render clouds at the old y108 height.
+* Small changes to the features generated in all biomes, mostly tweaked to be a little more faithful to their original respective versions.  The most notable changes:
+	* Infdev 20100227 biomes no longer generate trees.
+	* Beta Swampland biome no longer generate dead shrubs.
+	* Various blob types (dirt, gravel, etc.) no longer generate in older classic biomes.
+* Improved Beta/PE player spawn locators.
+
+### v2.3.0
+* Added terrain and biome generation port of MCPE v0.6.0 alpha.
+  * MCPE terrain generation code of this era is largely identical to that in JE Beta.  The notable differences are the Mersenne Twister algorithm being used for PRNG and Perlin noise for climate noisemap generation instead of Simplex noise.
+  * The MCPE biome provider can interface with the Beta chunk generator and vice-versa to generate slightly different terrain due to the distinct climate noisemaps.
+  * Use 'pe' as the world and biome type if generating on a server.
+  * Includes port of MCPE player spawn algorithm, should place you within the original 256 block bounds of the world.
+* Added 16 biomes emulating MCPE v0.6.0 alpha look and feel. 11 biomes based on original code, and 5 vanilla-style ocean biomes to fill out bodies of water.
+* Added a proper port of the Indev player spawn algorithm, should lead to less oddly placed player spawns and Indev houses.
+* Added a new config file for compatibility options.
+  * Currently the only option is a list of biomes you can specify should override the old surface builders (i.e. when generating vanilla or modded biomes).
+* Config file options are better organized now.
+* Improved internal heightmap handling.
+* Removed icebergs from Beta Frozen Ocean biome.
+* 'Fixed Seed' option can now be set with strings (e.g. Glacier instead of 1772835215).
+* Fixed old Fancy Oak tree feature name, previously 'oak_fancy_oak', now 'old_fancy_oak'.
+* Relicensed under MIT.
+
 ### v2.2.0
 * All world/biome generation settings relevant to a world/biome type are now saved to the level file, instead of just the ones that are modified from the defaults.
 * Server world creation updated to be consistent with client world creation. Instead of specifying the Modern Beta world type in the server.properties 'level-type' field, users should now set 'level-type' to 'modern_beta' and set the Modern Beta world type through the 'worldType' field in the Modern Beta generation config file.
