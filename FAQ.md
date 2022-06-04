@@ -1,3 +1,7 @@
+When is the next update coming out?
+
+* With the 1.18.2 release, I'll be placing the mod's development (except for serious bugfixes) on hiatus due to a combination of real life developments and the increasing difficulty of maintaining a world generation mod for a constantly-changing game to the degree of quality I seek. I appreciate all of your support these past two years!
+
 Can you add a Beta 1.8+ terrain generator?
 
 * Sorry, I am not interested in adding post-b1.7 terrain generators.
@@ -15,10 +19,6 @@ Why do some things like ores or trees do not generate in the same places they di
 * While this mod features backports of some old features like larger fancy oak trees, noise-based tree decoration, and the old clay generator, the focus is more on bringing modern features to classic terrain, so the mod uses vanilla feature (tree, ore, plants, etc.) populators whenever possible.  While possible to have everything generate exactly as they used to, it is a great deal of work to port and maintain every single generation feature for every world type in the mod.  
 
 * You may also notice anachronistic features like tall grass (and trees in the case of Infdev 02272010) in older world types; this is to make older world types survival-friendly as the mod makes no attempt to alter gameplay.  Feel free to use the provided data pack files to modify the biomes to your liking.
-
-Do you plan to support Minecraft 1.17/1.18?
-
-* Yes (the caves part of it, at least)!  Check out the snapshot releases if you're interested in seeing where mod development is for the moment.
 
 Can you add Forge support?
 
