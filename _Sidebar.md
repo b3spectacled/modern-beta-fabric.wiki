@@ -7,7 +7,12 @@
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/FAQ">FAQ</a></li>
    </ul>
  </li>
-  <li><h3>1.17 Customization</h3>
+<li><h3>1.19 Customization</h3>
+    <ul>
+      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.19-Data-Packs">Data Packs</a></li>
+    </ul>
+  </li>
+<li><h3>1.17 Customization</h3>
     <ul>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.17-Generator-Settings">Generator Settings</a></li>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.17-Biome-Settings">Biome Settings</a></li>
