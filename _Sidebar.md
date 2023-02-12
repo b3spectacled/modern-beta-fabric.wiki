@@ -10,6 +10,10 @@
 <li><h3>1.19 Customization</h3>
     <ul>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.19-Data-Packs">Data Packs</a></li>
+      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.19-Chunk-Settings">Generator Settings</a></li>
+      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.19-Biome-Settings">Biome Settings</a></li>
+      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.19-Cave-Biome-Settings">Cave Biome Settings</a></li>
+      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.19-Rendering-Settings">Rendering Settings</a></li>
     </ul>
   </li>
 <li><h3>1.17 Customization</h3>
@@ -25,13 +29,11 @@
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.16-Generator-Settings">Generator Settings</a></li>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.16-Biome-Settings">Biome Settings</a></li>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.16-Rendering-Settings">Rendering Settings</a></li>
-      <li><h4>Customization through Datapacks</h4></li>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.16-Data-Packs">Data Packs</a></li>
     </ul>
   </li>
   <li><h3>Misc</h3>
    <ul>
-      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/Updating-Old-Worlds">Updating Old Worlds</a></li>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/Changelog">Changelog</a></li>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/Credits">Credits</a></li>
    </ul>
