@@ -17,10 +17,7 @@
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.17-Generator-Settings">Generator Settings</a></li>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.17-Biome-Settings">Biome Settings</a></li>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.17-Rendering-Settings">Rendering Settings</a></li>
-      <li><h4>Customization through Datapacks</h4></li>
-      <ul>
-        <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.17-Data-Packs">Data Packs</a></li>
-      </ul>
+      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.17-Data-Packs">Data Packs</a></li>
     </ul>
   </li>
 <li><h3>1.16 Customization</h3>
@@ -29,9 +26,7 @@
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.16-Biome-Settings">Biome Settings</a></li>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.16-Rendering-Settings">Rendering Settings</a></li>
       <li><h4>Customization through Datapacks</h4></li>
-      <ul>
-        <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.16-Data-Packs">Data Packs</a></li>
-      </ul>
+      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.16-Data-Packs">Data Packs</a></li>
     </ul>
   </li>
   <li><h3>Misc</h3>
