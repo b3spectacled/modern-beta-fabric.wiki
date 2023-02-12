@@ -5,9 +5,9 @@ Select the _Modern Beta_ world type.
 Customization via the in-game GUI has been removed as of 5.0+1.19.3. You can customize generation settings in-depth using data packs. See [here](https://github.com/b3spectacled/modern-beta-fabric-datapacks) for the latest template data packs, by version.
 
 For more info on the chunk, biome, and cave biome generator settings, see:
-* Chunk Settings
-* Biome Settings
-* Cave Biome Settings
+* [Chunk Settings](https://github.com/b3spectacled/modern-beta-fabric/wiki/1.19-Chunk-Settings)
+* [Biome Settings](https://github.com/b3spectacled/modern-beta-fabric/wiki/1.19-Biome-Settings)
+* [Cave Biome Settings](https://github.com/b3spectacled/modern-beta-fabric/wiki/1.19-Cave-Biome-Settings)
 
 ### For Versions for Minecraft 1.18.x and earlier
 
