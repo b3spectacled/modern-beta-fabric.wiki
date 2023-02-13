@@ -10,7 +10,6 @@
 <li><h3>1.19 Customization</h3>
     <ul>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.19-Data-Packs">Data Packs</a></li>
-      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.19-Resource-Packs">Resource Packs</a></li>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.19-Chunk-Settings">Chunk Settings</a></li>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.19-Biome-Settings">Biome Settings</a></li>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/1.19-Cave-Biome-Settings">Cave Biome Settings</a></li>
