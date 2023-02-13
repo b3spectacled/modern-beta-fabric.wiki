@@ -4,7 +4,7 @@ The latest template resource packs, by version, can be found [here](https://gith
 
 ### How to Modify
 
-Modern Beta uses the vanilla colormaps, which can be found in the following resource pack locations:
+Modern Beta uses the vanilla colormaps, which can be placed in the following resource pack locations:
 * **Grass:** `assets/minecraft/textures/colormap/grass.png`
 * **Foliage:** `assets/minecraft/textures/colormap/foliage.png`
 
