@@ -3,6 +3,7 @@
    <ul>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/Using-Modern-Beta-for-Single-Player">For Single Player</a></li>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/Using-Modern-Beta-for-Server-Multiplayer">For Servers</a></li>
+      <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/Resource-Packs">Resource Packs</a></li>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/Known-Issues-and-Incompatibilities">Known Issues/Incompatibilities</a></li>
       <li><a href="https://github.com/b3spectacled/modern-beta-fabric/wiki/FAQ">FAQ</a></li>
    </ul>
