@@ -1,3 +1,5 @@
+![Modern Beta with alternate colormaps](https://i.imgur.com/AhGyznb.png)
+
 Modern Beta can take full advantage of resource pack colormaps. When using the `beta` or `pe` biome providers, you can toggle rendering options to use the noise-based climate sampler to sample colors from the entire colormap gamut.
 
 The latest template resource packs, by version, can be found [here](https://github.com/b3spectacled/modern-beta-fabric-resourcepacks).
