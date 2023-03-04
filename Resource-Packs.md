@@ -6,11 +6,17 @@ The latest template resource packs, by version, can be found [here](https://gith
 
 ### How to Modify
 
-Modern Beta uses the vanilla colormaps, which can be placed in the following resource pack locations:
+Colormaps can be placed in the following resource pack locations:
 * **Grass:** `assets/minecraft/textures/colormap/grass.png`
 * **Foliage:** `assets/minecraft/textures/colormap/foliage.png`
+* **Water:** `assets/minecraft/optifine/colormap/water.png`
+* **Underwater:** `assets/minecraft/optifine/colormap/underwater.png`
 
-When modifying or creating your own colormaps, ensure that the entire colormap section is filled.
+### Template Colormap
+
+![](https://i.imgur.com/uelju6c.png)
+
+When modifying or creating your own colormaps, ensure that the entire (black area) colormap section is filled.
 
 ***
 
