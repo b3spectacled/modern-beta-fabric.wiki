@@ -23,4 +23,4 @@ When modifying or creating your own colormaps, ensure that the entire (black are
 
 ***
 
-_Updated as of v5.1 (1.19.3)_
+_Updated as of v5.2 (1.19.3)_
