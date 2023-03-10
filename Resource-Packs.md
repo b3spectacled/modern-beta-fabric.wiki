@@ -7,10 +7,13 @@ The latest template resource packs, by version, can be found [here](https://gith
 ### How to Modify
 
 Colormaps can be placed in the following resource pack locations:
+
 * **Grass:** `assets/minecraft/textures/colormap/grass.png`
 * **Foliage:** `assets/minecraft/textures/colormap/foliage.png`
 * **Water:** `assets/minecraft/optifine/colormap/water.png`
 * **Underwater:** `assets/minecraft/optifine/colormap/underwater.png`
+
+Optifine/Colormatic is not required to use water and underwater colormaps.
 
 ### Template Colormap
 
