@@ -1,8 +1,8 @@
 ### For Versions for Minecraft 1.19.x and later
 
-Select the _Modern Beta_ world type.
+Select the _Modern Beta_ world type. Click through the customization menu to select from several base world presets. Holding down the Alt key while scrolling will allow you to select from several more "non-vanilla" presets.
 
-Customization via the in-game GUI has been removed as of 5.0+1.19.3. You can customize generation settings in-depth using data packs. See [here](https://github.com/b3spectacled/modern-beta-fabric-datapacks) for the latest template data packs, by version.
+You can customize generation settings in-depth using the in-game world customization GUI or through data packs. See [here](https://github.com/b3spectacled/modern-beta-fabric-datapacks) for the latest template data packs, by version.
 
 For more info on the chunk, biome, and cave biome generator settings, see:
 * [Chunk Settings](https://github.com/b3spectacled/modern-beta-fabric/wiki/1.19-Chunk-Settings)
