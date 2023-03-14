@@ -19,4 +19,4 @@ You can configure rendering settings for Modern Beta through Mod Menu (recommend
 
 ***
 
-_Updated as of v5.1 (1.19.3)_
+_Updated as of v6.0 (1.19.4)_
