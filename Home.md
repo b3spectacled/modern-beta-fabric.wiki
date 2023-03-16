@@ -1,4 +1,4 @@
-![](https://i.imgur.com/8DFCcbR.png)
+![](https://i.imgur.com/mRsTZkF.png)
 
 ### Welcome to the Modern Beta Fabric wiki!  
 
