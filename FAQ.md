@@ -1,3 +1,14 @@
+Help, the mod will not load and I'm getting the error:
+
+```
+Incompatible mod set!
+net.fabricmc.loader.impl.FormattedException: Mod resolution encountered an incompatible mod set!
+A potential solution has been determined:
+	 - Install fabric, any version.
+```
+
+* Please install the latest version of [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) for your respective Minecraft version.
+
 Can you add a Beta 1.8+ terrain generator?
 
 * Sorry, I am not interested in adding post-b1.7 terrain generators.
