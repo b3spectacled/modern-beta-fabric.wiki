@@ -9,6 +9,10 @@ A potential solution has been determined:
 
 * Please install the latest version of [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) for your respective Minecraft version.
 
+Why aren't vanilla biomes generating correctly when using the Beta Vanilla preset (1.19 and later)?
+
+* Vanilla biomes aren't officially supported by the mod. There are significant issues in getting them to generate properly with the tight integration of vanilla biome placement, surface generation, and noise methods.
+
 Can you add a Beta 1.8+ terrain generator?
 
 * Sorry, I am not interested in adding post-b1.7 terrain generators.
