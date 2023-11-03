@@ -10,8 +10,8 @@ Colormaps can be placed in the following resource pack locations:
 
 * **Grass:** `assets/minecraft/textures/colormap/grass.png`
 * **Foliage:** `assets/minecraft/textures/colormap/foliage.png`
-* **Water:** `assets/minecraft/optifine/colormap/water.png`
-* **Underwater:** `assets/minecraft/optifine/colormap/underwater.png`
+* **Water:** `assets/modern_beta/textures/colormap/water.png`
+* **Underwater:** `assets/modern_beta/textures/colormap/underwater.png`
 
 Optifine/Colormatic is not required to use water and underwater colormaps.
 
@@ -23,4 +23,4 @@ When modifying or creating your own colormaps, ensure that the entire (black are
 
 ***
 
-_Updated as of v5.2 (1.19.3)_
+_Updated as of v6.5 (1.20.2)_
